@@ -14,10 +14,9 @@ The parts that most need a player are listed under [Status](#status). A test on 
 
 ## Play it
 
-**No patch has been published yet.** Version 0.3.1 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Custom-Robo-V2/releases) page. Until then you can [build it](#translate-it) from your own copy.
+The latest release is **[v0.8.0](https://github.com/retro-trans/Custom-Robo-V2/releases/tag/v0.8.0)**, the first public version.
 
-Version 0.3.1 covers:
+Version 0.8.0 covers:
 
 - All story dialogue and choices: 4,811 lines.
 - Menus, part info, stages, the glossary, battle advice, chapter titles and credits.
@@ -28,7 +27,7 @@ Version 0.3.1 covers:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Nintendo 64 | Japanese (NCZJ) | Big-endian `.z64` ROM | `Custom-Robo-V2-English-v0.3.1.xdelta` (not published yet) |
+| Nintendo 64 | Japanese (NCZJ) | Big-endian `.z64` ROM | `Custom-Robo-V2-English-v0.8.0.xdelta` |
 
 Your ROM must match these values. A `.n64` or `.v64` dump has a different byte order and must be converted to `.z64` first.
 
@@ -38,9 +37,10 @@ Your ROM must match these values. A `.n64` or `.v64` dump has a different byte o
 | SHA-1 | `f9515c2482af8df791339536f60260509c424f6a` |
 | MD5 | `115118dd5e0f02d82ba1bf070a7b78f1` |
 
-Use Delta Patcher, or xdelta3 on the command line:
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools), choose **Automatic**, select your ROM, and choose **Latest**.
+By hand, use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Custom Robo V2 (Japan).z64" Custom-Robo-V2-English-v0.3.1.xdelta "Custom Robo V2 (English v0.3.1).z64"
+    xdelta3 -d -s "Custom Robo V2 (Japan).z64" Custom-Robo-V2-English-v0.8.0.xdelta "Custom Robo V2 (English v0.8.0).z64"
 
 The result must have the SHA-1 `41090d786a8a80176b79a74e967d2cbccd89d038`.
 
@@ -64,12 +64,12 @@ python tools/extract_menu.py           # read the menu text from your ROM
 #   edit work/translation/en/*.txt; the Japanese is in work/source/slices
 python tools/check_dialogue.py         # check tokens and lengths
 python tools/check_menu.py             # check that menu text fits its windows
-python tools/build.py 0.3.1            # build the ROM in work/output
-python tools/verify.py "work/output/Custom Robo V2 (English v0.3.1).z64"
-python tools/package.py 0.3.1          # make the xdelta patch and prove it
+python tools/build.py 0.8.0            # build the ROM in work/output
+python tools/verify.py "work/output/Custom Robo V2 (English v0.8.0).z64"
+python tools/package.py 0.8.0          # make the xdelta patch and prove it
 ```
 
-Without any changes this rebuilds the exact 0.3.1 ROM above. Text wraps to the window by itself, so lines need no manual breaks.
+Without any changes this rebuilds the exact 0.8.0 ROM above. Text wraps to the window by itself, so lines need no manual breaks.
 Before committing, run `python tools/strip_jp.py` to update the `.en.json` files.
 
 You need your own copy of the game. This repository has no ROM and no dump of the Japanese script.
@@ -139,7 +139,7 @@ Part and robo names mostly follow the lists at [Almar's Guides](https://almarsgu
 | Playtesting | partial, in one emulator (mupen64plus) only |
 
 **Played in English:** the first four story battles and on into the second day, a full VS match won by each side, one 2on2 round and
-the 2on2 tutorial. Most of this was on builds 0.2.0 to 0.2.2. Later chapters were only opened with a test ROM: first scenes of 24 of the 78.
+the 2on2 tutorial. Most of this was on builds 0.2.0 to 0.2.2, before the font change. Later chapters were only opened with a test ROM: first scenes of 24 of the 78.
 
 **Not played yet:** the story from start to end, the later battles and The Grand Battle, the Parts Generator, a whole 2on2 match, and
 anything on a real console.

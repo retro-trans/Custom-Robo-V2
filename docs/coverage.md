@@ -1,4 +1,4 @@
-# Coverage report, v0.3.1
+# Coverage report, v0.8.0
 
 Paths under `work/playtests` are local playtest records and are not in the repository.
 
@@ -25,9 +25,11 @@ Uncertain:
 Checked on screen: title and mode menus, options, file select, name entry, save and reload after power-off, tutorial, battle menus, customize, part info for all five part kinds, part lists, opponent and stage info, glossary, battle advice, pause, View Controls, Test Fire, world map with building titles, choices, first battle to the end, credits, THE END, Grand Battle ending, attract demo, 2-on-2 explanation, stage select for VS and 2on2 (more controllers).
 Playtest of 29 December 2026, from a new game with normal saves: battles 1 to 4 won, story into the second day at the Robo Station, field pause menu, VS, 2on2 and Free Battle, the whole 2on2 tutorial, rename, copy and erase. Battles 1 to 3 were played on v0.2.0 and battle 4 on v0.2.1; all fixes were checked again on v0.2.2. Report: `work/playtests/custom-robo-v2-20261229-0809/report.md`.
 
-Font change in v0.3.0, checked from cold boots: opening dialogue, main menu, name entry, options, save, copy and erase messages, mode info, stage select, customize, info for all five part kinds, part lists, opponent and stage info, battle advice, glossary, pause, text speed, VS setup, attract demo, and scenes from chapters 20, 39, 42, 44 and 78. The longest glossary title was checked with a test ROM. Not seen again with the new font: credits (widest line 178 px of 320), map and chapter titles, and a battle. Screenshots: `work/playtests/font-v030/screenshots`.
+Font change in v0.3.0, checked from cold boots: opening dialogue, main menu, name entry, options, save, copy and erase messages, mode info, stage select, customize, info for all five part kinds, part lists, opponent and stage info, battle advice, glossary, pause, text speed, VS setup, attract demo, and scenes from chapters 20, 39, 42, 44 and 78. The longest glossary title was checked with a test ROM. Not seen again with the new font: map and chapter titles, and a battle to its end. Screenshots: `work/playtests/font-v030/screenshots`.
 
 v0.3.1 moves the glyphs by one column. Checked again: opening dialogue, name entry (at 320, 640 and 960 px), pause, battle advice, glossary, mode info, VS customize and robo info.
+
+v0.8.0 is the same ROM as v0.3.1. The first part of the credits and THE END were checked with this font, using a debug ROM.
 
 Chapters opened for at least their first scenes: 1, 4, 7, 11, 17, 19, 20, 28, 30, 39, 42, 43, 44, 47, 48, 53, 57, 62, 68, 69, 73, 74, 77, 78.
 

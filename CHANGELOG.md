@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+First public release. The ROM is identical to 0.3.1; only the version number is new.
+- The credits and THE END were checked with the current font.
+- `package.py` takes xdelta3 from the PATH or `XDELTA3`, and `build.py` makes `work/output` when it is missing.
+
 ## 0.3.1 (not released)
 - Letters had a thin left stroke and thicker other strokes when an emulator enlarges the picture (seen with Glide64 at 2x). The glyphs now start one column further into their cell, which avoids the column drawn at half width. Letter shapes, spacing and line breaks are unchanged.
 - `m64p_host.py`: `M64_W` sets the render width, `M64_VIDEO` the video plugin.
