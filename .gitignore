@@ -1,0 +1,14 @@
+# game images and data
+*.z64
+*.n64
+*.v64
+work/source/
+# local tools, builds, patches and playtest runs
+work/emulator/
+work/output/
+work/playtests/
+incoming/
+# working files; only the *.en.json copies are committed
+work/translation/**/*.txt
+work/translation/**/*.jp.json
+__pycache__/

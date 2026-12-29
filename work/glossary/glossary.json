@@ -1,0 +1,954 @@
+{
+ "meta": {
+  "target": "en",
+  "sources": {
+   "script": "the game's own dialogue (gender, pronoun and voice evidence)",
+   "parts": "https://almarsguides.com/retro/walkthroughs/n64/games/custom-robo-v2/misc/lists/ (community part and robo names)"
+  },
+  "rule": "Use 'en' exactly. gender 'unknown' = write they/them or avoid the pronoun."
+ },
+ "characters": [
+  {
+   "jp": "$A00",
+   "en": "$A00",
+   "gender": "male",
+   "note": "player's name token, keep as is. Futaba calls him 'big brother'. Silent protagonist."
+  },
+  {
+   "jp": "フタバ",
+   "en": "Futaba",
+   "gender": "female",
+   "note": "player's little sister; calls herself フーちゃん = 'Fu'. Precocious small child, baby-talk ending でしゅ. Voice: cheerful, slightly over-grand vocabulary, light lisp only now and then ('pwesent' is too much; use an occasional 'yup yup' or 'you know'). Never spell out heavy baby talk."
+  },
+  {
+   "jp": "ママ",
+   "en": "Mom",
+   "gender": "female",
+   "note": "player's mother, gentle, knows nothing about robos"
+  },
+  {
+   "jp": "ゲンタ",
+   "en": "Genta",
+   "gender": "male",
+   "note": "hot-blooded friend, brash and jokey, オレ"
+  },
+  {
+   "jp": "タイヘイ",
+   "en": "Taihei",
+   "gender": "male",
+   "note": "mild, bookish friend, explains the rules politely, ボク"
+  },
+  {
+   "jp": "ユリエ",
+   "en": "Yurie",
+   "gender": "female",
+   "note": "mysterious girl, Mamoru's little sister (13-058..061). Cute and light at first; nickname ユリポン = 'Yuripon'"
+  },
+  {
+   "jp": "ジロウ",
+   "en": "Jirou",
+   "gender": "male",
+   "note": "cool veteran drifter-commander, laconic, オレ; self-styled 'Eternal Number Two'. NOT one of the three brothers"
+  },
+  {
+   "jp": "ケンゴ",
+   "en": "Kengo",
+   "gender": "male",
+   "note": "eldest of the three brothers (with the twins Tsurugi and Yaiba), believed dead"
+  },
+  {
+   "jp": "フドウ",
+   "en": "Fudou",
+   "gender": "male",
+   "note": "Takuma Dojo member"
+  },
+  {
+   "jp": "タクマ",
+   "en": "Takuma",
+   "gender": "male",
+   "note": "head of the Takuma Dojo, hearty and commanding"
+  },
+  {
+   "jp": "ナナセ",
+   "en": "Nanase",
+   "gender": "female",
+   "note": "boyish, blunt woman, Takuma Dojo's speed specialist, アタシ; Rokudou's only child and heir (30-171, late spoiler, do not reveal early)"
+  },
+  {
+   "jp": "トラジ",
+   "en": "Toraji",
+   "gender": "male",
+   "note": "power specialist of the Takuma Dojo, ボク, big and gentle"
+  },
+  {
+   "jp": "ツルギ",
+   "en": "Tsurugi",
+   "gender": "male",
+   "note": "twin (younger brother)"
+  },
+  {
+   "jp": "ヤイバ",
+   "en": "Yaiba",
+   "gender": "male",
+   "note": "twin (elder brother)"
+  },
+  {
+   "jp": "フカシ",
+   "en": "Fukashi",
+   "gender": "male",
+   "note": "blowhard who calls himself オレさま = 'the great Fukashi'"
+  },
+  {
+   "jp": "カリン",
+   "en": "Karin",
+   "gender": "female",
+   "note": "perky 'commander girl', アタシ"
+  },
+  {
+   "jp": "シンイチ",
+   "en": "Shinichi",
+   "gender": "male",
+   "note": "polite theorist, nickname 理論派のシンちゃん = 'Shin the Theorist'"
+  },
+  {
+   "jp": "ロボ博士 / 博士",
+   "en": "Dr. Robo / Doctor",
+   "gender": "male",
+   "note": "speaker label 博士 = 'Dr. Robo'; laughs ムハハ = 'Mwahaha'; hearty old man"
+  },
+  {
+   "jp": "マモル",
+   "en": "Mamoru",
+   "gender": "male",
+   "note": "legendary champion, calm; Yurie's older brother"
+  },
+  {
+   "jp": "プラネッタ",
+   "en": "Planetta",
+   "gender": "female",
+   "note": "as a person; also a robo"
+  },
+  {
+   "jp": "リヒト",
+   "en": "Licht",
+   "gender": "male",
+   "note": "refined rival, ボク"
+  },
+  {
+   "jp": "カトレア",
+   "en": "Cattleya",
+   "gender": "female",
+   "note": "rich heiress of Lambda, haughty lady's speech"
+  },
+  {
+   "jp": "じい",
+   "en": "Butler",
+   "gender": "male",
+   "note": "Cattleya's butler, very formal"
+  },
+  {
+   "jp": "ロウガ",
+   "en": "Rouga",
+   "gender": "male",
+   "note": "Dark Commander officer, menacing, オレ"
+  },
+  {
+   "jp": "ホムラ",
+   "en": "Homura",
+   "gender": "male",
+   "note": "Dark Commander officer, says ボク; cruel, playful (male: script rows 29-021, 29-022)"
+  },
+  {
+   "jp": "コテング",
+   "en": "Kotengu",
+   "gender": "male",
+   "note": "Dark Commander officer, rowdy (male, boyish, オイラ: script rows 23-028)"
+  },
+  {
+   "jp": "ミナモ",
+   "en": "Minamo",
+   "gender": "female",
+   "note": "'the Bewitching Warrior' (妖艶の女戦士)"
+  },
+  {
+   "jp": "ゴウセツ",
+   "en": "Gousetsu",
+   "gender": "male",
+   "note": "'the Raging Fierce God' (あらぶる鬼神); rustic ズラ dialect: give a light country drawl"
+  },
+  {
+   "jp": "スバル",
+   "en": "Subaru",
+   "gender": "male",
+   "note": "elite dark warrior, ボク"
+  },
+  {
+   "jp": "シノノメ",
+   "en": "Shinonome",
+   "gender": "unknown",
+   "note": "dark warrior, ワタシ"
+  },
+  {
+   "jp": "ボロンジ",
+   "en": "Boronji",
+   "gender": "male",
+   "note": "old man, ワシ"
+  },
+  {
+   "jp": "ロクドウ",
+   "en": "Rokudou",
+   "gender": "male",
+   "note": "supreme leader of Goliath (総統 = Supreme Leader), ワシ, Nanase's father"
+  },
+  {
+   "jp": "ハヤオ",
+   "en": "Hayao",
+   "gender": "male",
+   "note": "オレ"
+  },
+  {
+   "jp": "シーザー",
+   "en": "Caesar",
+   "gender": "male",
+   "note": "a monkey commander"
+  },
+  {
+   "jp": "クレオパトラ",
+   "en": "Cleopatra",
+   "gender": "female",
+   "note": "a talking dolphin"
+  },
+  {
+   "jp": "ロボキチ",
+   "en": "Robokichi",
+   "gender": "male",
+   "note": "old robo fanatic, ワシ"
+  },
+  {
+   "jp": "ジェイク",
+   "en": "Jake",
+   "gender": "male",
+   "note": "American; broken Japanese with English words. Render as over-excited showman English ('Hey hey, me Jake!' is NOT ok; use slangy, exuberant English)"
+  },
+  {
+   "jp": "ピータロウ",
+   "en": "Peetarou",
+   "gender": "male"
+  },
+  {
+   "jp": "ゴロー",
+   "en": "Gorou",
+   "gender": "male",
+   "note": "master of ceremonies, ワタシ"
+  },
+  {
+   "jp": "サルムラ",
+   "en": "Sarumura",
+   "gender": "unknown"
+  },
+  {
+   "jp": "武龍斎 (person)",
+   "en": "Buryusai",
+   "gender": "male"
+  },
+  {
+   "jp": "ペペ",
+   "en": "Pepe",
+   "gender": "unknown"
+  },
+  {
+   "jp": "ロディ",
+   "en": "Rody",
+   "gender": "unknown"
+  },
+  {
+   "jp": "パンチ",
+   "en": "Punch",
+   "gender": "unknown"
+  },
+  {
+   "jp": "ジェイムスン",
+   "en": "Jameson",
+   "gender": "it",
+   "note": "Rokudou's illegal giant robo"
+  },
+  {
+   "jp": "ラムダ会長",
+   "en": "Chairman Lambda",
+   "gender": "male"
+  },
+  {
+   "jp": "イク / ナオキ / マリ / セイジ / ジュウゾウ / サチコ / ミツル / ヒロシ / ヨシオ",
+   "en": "Iku / Naoki / Mari / Seiji / Juuzou / Sachiko / Mitsuru / Hiroshi / Yoshio"
+  },
+  {
+   "jp": "少年 / 少女 / 青年 / 老人 / 小さな子 / 女の人 / 男 / 大男",
+   "en": "Boy / Girl / Young Man / Old Man / Little Kid / Woman / Man / Big Man"
+  },
+  {
+   "jp": "係員 / 門番 / 番人 / 団員 / キャスター / 記者 / 研究員",
+   "en": "Attendant / Gatekeeper / Guard / Member / Newscaster / Reporter / Researcher"
+  },
+  {
+   "jp": "父おや / 母おや / 会長 / チャンピオン / キャップ / オヤジ",
+   "en": "Father / Mother / Chairman / Champion / Cap / Old Guy"
+  },
+  {
+   "jp": "やみ戦士 / 四天王",
+   "en": "Dark Warrior / Four Kings"
+  },
+  {
+   "jp": "？？？",
+   "en": "???"
+  }
+ ],
+ "terms": [
+  {
+   "jp": "カスタムロボ",
+   "en": "Custom Robo"
+  },
+  {
+   "jp": "ロボ",
+   "en": "robo",
+   "note": "lower case; plural robos"
+  },
+  {
+   "jp": "ロボキューブ",
+   "en": "Robo Cube"
+  },
+  {
+   "jp": "ロボバトル",
+   "en": "Robo Battle"
+  },
+  {
+   "jp": "コマンダー",
+   "en": "commander",
+   "note": "someone who controls a robo; capital only in titles"
+  },
+  {
+   "jp": "ロボステーション",
+   "en": "Robo Station"
+  },
+  {
+   "jp": "ホロセウム",
+   "en": "Holosseum"
+  },
+  {
+   "jp": "ホロセウム・デッキ",
+   "en": "Holosseum Deck"
+  },
+  {
+   "jp": "ポータブル・ホロセウム",
+   "en": "Portable Holosseum"
+  },
+  {
+   "jp": "ダイブ",
+   "en": "dive",
+   "note": "sending your consciousness into a robo"
+  },
+  {
+   "jp": "デュアル・ダイブ",
+   "en": "Dual Dive"
+  },
+  {
+   "jp": "アイ・コンタクト・レジスター",
+   "en": "Eye Contact Register"
+  },
+  {
+   "jp": "カスタマイズ",
+   "en": "customization / customize"
+  },
+  {
+   "jp": "パーツ",
+   "en": "part(s)"
+  },
+  {
+   "jp": "パーツ・ジェネレータ",
+   "en": "Parts Generator"
+  },
+  {
+   "jp": "ロボ・リジェネレータ",
+   "en": "Robo Regenerator"
+  },
+  {
+   "jp": "実体化",
+   "en": "materialize"
+  },
+  {
+   "jp": "パーツデータ",
+   "en": "part data"
+  },
+  {
+   "jp": "キャノボット",
+   "en": "Cannobot"
+  },
+  {
+   "jp": "キューブ",
+   "en": "cube"
+  },
+  {
+   "jp": "ガン / ボム / ポッド / レッグ",
+   "en": "gun / bomb / pod / legs",
+   "note": "item names: Gun, Bomb, Pod, Leg"
+  },
+  {
+   "jp": "アタック / ボタン・アタック",
+   "en": "melee attack / melee",
+   "note": "the robo's own charge attack; #c is the button icon"
+  },
+  {
+   "jp": "ダウン",
+   "en": "knockdown / knocked down"
+  },
+  {
+   "jp": "空中ダッシュ",
+   "en": "air dash"
+  },
+  {
+   "jp": "無敵",
+   "en": "invincible"
+  },
+  {
+   "jp": "違法パーツ",
+   "en": "illegal parts"
+  },
+  {
+   "jp": "違法ロボ",
+   "en": "illegal robo"
+  },
+  {
+   "jp": "サンデー・マッチ",
+   "en": "Sunday Match"
+  },
+  {
+   "jp": "グレート・ロボカップ / ＧＲＣ",
+   "en": "Great Robo Cup / GRC"
+  },
+  {
+   "jp": "Ｖコマンダー",
+   "en": "V Commander"
+  },
+  {
+   "jp": "ビクトリー・ウェイ",
+   "en": "Victory Way"
+  },
+  {
+   "jp": "バトルスクウェア",
+   "en": "Battle Square"
+  },
+  {
+   "jp": "バトルフォート",
+   "en": "Battle Fort"
+  },
+  {
+   "jp": "コテージ",
+   "en": "Cottage"
+  },
+  {
+   "jp": "マリンパーク",
+   "en": "Marine Park"
+  },
+  {
+   "jp": "マリンパーク・フェスティバル",
+   "en": "Marine Park Festival"
+  },
+  {
+   "jp": "タクマ塾",
+   "en": "Takuma Dojo"
+  },
+  {
+   "jp": "塾生 / 門下生",
+   "en": "student"
+  },
+  {
+   "jp": "卒業試験 / 入門試験",
+   "en": "graduation exam / entrance exam"
+  },
+  {
+   "jp": "ラムダ・コーポレーション / ラムダ社",
+   "en": "Lambda Corporation / Lambda"
+  },
+  {
+   "jp": "ひみつけっしゃゴライアス",
+   "en": "the secret society Goliath"
+  },
+  {
+   "jp": "ゴライアス",
+   "en": "Goliath"
+  },
+  {
+   "jp": "ドレッド",
+   "en": "Dread",
+   "note": "gang/organisation"
+  },
+  {
+   "jp": "ドレッド四天王",
+   "en": "Dread's Four Kings"
+  },
+  {
+   "jp": "やみ戦士",
+   "en": "Dark Warrior"
+  },
+  {
+   "jp": "やみバトル / 闇バトル",
+   "en": "Dark Battle"
+  },
+  {
+   "jp": "ポリス隊",
+   "en": "Police Squad"
+  },
+  {
+   "jp": "さいみんチップ",
+   "en": "Hypno Chip"
+  },
+  {
+   "jp": "総統",
+   "en": "Supreme Leader"
+  },
+  {
+   "jp": "２ｏｎ２ / ツーオンツー",
+   "en": "2-on-2"
+  },
+  {
+   "jp": "ノーマル・チェンジ / ダウン中チェンジ",
+   "en": "Normal Change / Down Change"
+  },
+  {
+   "jp": "旅立ち編",
+   "en": "A New Journey"
+  },
+  {
+   "jp": "激闘編",
+   "en": "The Grand Battle"
+  },
+  {
+   "jp": "シナリオモード / フリーバトル",
+   "en": "Scenario mode / Free Battle"
+  },
+  {
+   "jp": "ノンリミット・バトル",
+   "en": "No-Limit Battle"
+  },
+  {
+   "jp": "パーツとりあげバトル",
+   "en": "Parts Forfeit Battle"
+  },
+  {
+   "jp": "パーツレンタル・バトル",
+   "en": "Parts Rental Battle"
+  },
+  {
+   "jp": "試し撃ち",
+   "en": "Test Fire"
+  },
+  {
+   "jp": "攻略アドバイス",
+   "en": "Battle Advice"
+  },
+  {
+   "jp": "用語解説",
+   "en": "Glossary"
+  },
+  {
+   "jp": "スコア情報 / ノルマスコア / スコア・システム",
+   "en": "Score Info / target score / Score System"
+  },
+  {
+   "jp": "ブロンズ・タワー / シルバー・タワー / ゴールド・タワー",
+   "en": "Bronze Tower / Silver Tower / Gold Tower"
+  },
+  {
+   "jp": "フカシハウス / キング・オブ・フカシハウス",
+   "en": "Fukashi House / King of Fukashi House"
+  },
+  {
+   "jp": "フィンガー・コマンダー５",
+   "en": "Finger Commander Five"
+  },
+  {
+   "jp": "カスタム・レンジャー５",
+   "en": "Custom Ranger Five"
+  },
+  {
+   "jp": "ヘッドクラッシャー・コンボ / スパイラル・クインビー・コンボ",
+   "en": "Head Crusher Combo / Spiral Queen Bee Combo"
+  },
+  {
+   "jp": "独眼爺 / ホロセウムのようせい / 伝説のカマイタチ / 土佐の荒法師 / サイの目のお京 / 南国の大モグラ / 死神のシオン / 北海のシロクマ",
+   "en": "One-Eyed Gramps / the Holosseum Fairy / the Legendary Kamaitachi / the Wild Monk of Tosa / Okyo of the Dice / the Great Mole of the South / Zion the Reaper / the Polar Bear of the North Sea"
+  },
+  {
+   "jp": "パーツタイプ: スタイル",
+   "en": "Style: Normal Style, Speed Style, Armor Style, Jumper Style, Power Style"
+  },
+  {
+   "jp": "爆風: ゲイザー型 / ホライゾン型 / バースト型 / デストロイ型 / フリッパー型 / ピラー型 / スタン型 / トラクション型 / サイクロン型",
+   "en": "Geyser / Horizon / Burst / Destroy / Flipper / Pillar / Stun / Traction / Cyclone type"
+  },
+  {
+   "jp": "ステルスきのう",
+   "en": "stealth"
+  },
+  {
+   "jp": "ゲンちゃん",
+   "en": "Gen",
+   "note": "nickname of Genta"
+  },
+  {
+   "jp": "マスコット人形",
+   "en": "mascot doll"
+  },
+  {
+   "jp": "宿舎",
+   "en": "dorm"
+  },
+  {
+   "jp": "クサマ",
+   "en": "Professor Kusama",
+   "note": "Dr. Robo's real name"
+  },
+  {
+   "jp": "オーバーロード",
+   "en": "Overload"
+  },
+  {
+   "jp": "永遠のナンバー２",
+   "en": "Eternal Number Two",
+   "note": "Jirou's nickname"
+  },
+  {
+   "jp": "紹介状",
+   "en": "letter of introduction"
+  },
+  {
+   "jp": "幹部",
+   "en": "officer",
+   "note": "Takuma Dojo rank"
+  },
+  {
+   "jp": "やみバトル会場あと",
+   "en": "the old Dark Battle arena"
+  },
+  {
+   "jp": "ロボ・ショップ",
+   "en": "robo shop"
+  },
+  {
+   "jp": "試合前のあいさつ",
+   "en": "Let's have a good match!",
+   "note": "dojo pre-match salute"
+  },
+  {
+   "jp": "試合後のあいさつ",
+   "en": "Thank you for the match!",
+   "note": "dojo post-match salute"
+  },
+  {
+   "jp": "三人衆",
+   "en": "Goliath's Big Three",
+   "note": "Rouga, Kotengu and Boronji (not Homura); 'the Big Three' on repeat"
+  },
+  {
+   "jp": "五重の塔",
+   "en": "Five-Story Pagoda"
+  },
+  {
+   "jp": "ムーブ・オン！",
+   "en": "Move On!",
+   "note": "Homura's command"
+  },
+  {
+   "jp": "〜さま (villains)",
+   "en": "Lord X",
+   "note": "Lord Rokudou, Lord Rouga, Lord Kotengu, Lord Fukashi"
+  },
+  {
+   "jp": "トルネード・ファング",
+   "en": "Tornado Fang",
+   "note": "combo"
+  },
+  {
+   "jp": "公式コンボ",
+   "en": "official combo"
+  },
+  {
+   "jp": "自律機動型 / 自律機動ロボ",
+   "en": "autonomous type / autonomous robo"
+  },
+  {
+   "jp": "精神コントロール",
+   "en": "mind control"
+  }
+ ],
+ "robo_types": {
+  "シャイニングファイター": "Shining Fighter",
+  "エアリアルビューティー": "Aerial Beauty",
+  "エアリアルビューティ": "Aerial Beauty",
+  "ワイルドソルジャー": "Wild Soldier",
+  "メタルグラップラー": "Metal Grappler",
+  "トリックフライヤー": "Trick Flyer",
+  "セクシースタンナー": "Sexy Stunner",
+  "リトルレイダー": "Little Raider",
+  "リトルスプリンター": "Little Sprinter",
+  "ファニーオールドマン": "Funny Old Man",
+  "ファッティバイス": "Fatty Vice",
+  "ストライクバニッシャー": "Strike Vanisher",
+  "バーニングビースト": "Burning Beast"
+ },
+ "robos": {
+  "レイ２": "Ray Mk II",
+  "レイ〓": "Ray Mk II",
+  "レイ": "Ray",
+  "シェイド": "Shade",
+  "ソル": "Sol",
+  "ディム": "Dim",
+  "プラネッタ": "Planetta",
+  "コメット": "Comet",
+  "フレア": "Flare",
+  "ステラ": "Stella",
+  "コロナ": "Corona",
+  "ウィルソン": "Wilson",
+  "ジード": "Jeed",
+  "カーライル": "Carlyle",
+  "シュミット": "Schmidt",
+  "ゾラ": "Zora",
+  "ポーラベアー": "Polar Bear",
+  "タイガーロア": "Tiger Roar",
+  "メタルベアー": "Metal Bear",
+  "ブルホーン": "Bullhorn",
+  "クレイジーバブーン": "Crazy Baboon",
+  "カイザーヘッド": "Kaiser Head",
+  "スティンガーヘッド": "Stinger Head",
+  "オラクルヘッド": "Oracle Head",
+  "キーンヘッド": "Keen Head",
+  "ジョーカーヘッド": "Joker Head",
+  "アニー": "Annie",
+  "パメラ": "Pamela",
+  "ジェーン": "Jane",
+  "エイミー": "Amy",
+  "バネッサ": "Vanessa",
+  "パロット": "Parrot",
+  "ルーク": "Rook",
+  "ロビン": "Robin",
+  "ディッキー": "Dickie",
+  "ドレイク": "Drake",
+  "パーミル": "Per Mille",
+  "ルクス": "Lux",
+  "ベル": "Belle",
+  "ピコ": "Pico",
+  "ビット": "Bit",
+  "武龍斎": "Buryusai",
+  "虚無僧": "Komuso",
+  "独眼爺": "One-Eyed Gramps",
+  "頭源斎": "Togensai",
+  "銀髪翁": "Silver Elder",
+  "ハロゲン": "Halogen",
+  "ヘプタン": "Heptane",
+  "ドデカン": "Dodecane",
+  "プロパン": "Propane",
+  "ブチル": "Butyl",
+  "ランス": "Lance",
+  "アクス": "Axe",
+  "ジャベリン": "Javelin",
+  "スピア": "Spear",
+  "カトラス": "Cutlass",
+  "ホークマン": "Hawkman",
+  "ゴリオン": "Gorion",
+  "ドルフィー": "Dolphy",
+  "ウルフェン": "Wolfen",
+  "トリケラオー": "Tricera-O",
+  "ヒヨコリーダー": "Chick Leader",
+  "ベイオネット": "Bayonet",
+  "メイジェル": "Meijeru",
+  "レイ〓ダーク": "Ray Mk II Dark",
+  "ジェイムスン": "Jameson"
+ },
+ "guns": {
+  "ベーシックガン": "Basic Gun",
+  "３ウェイガン": "3-Way Gun",
+  "ガトリングガン": "Gatling Gun",
+  "バーティカルガン": "Vertical Gun",
+  "スナイパーガン": "Sniper Gun",
+  "スタンガン": "Stun Gun",
+  "ホーネットガン": "Hornet Gun",
+  "フレイムガン": "Flame Gun",
+  "ドラゴンガン": "Dragon Gun",
+  "スプラッシュガン": "Splash Gun",
+  "ライトアークガン": "R. Arc Gun",
+  "レフトアークガン": "L. Arc Gun",
+  "ショットガン": "Shotgun",
+  "レイフォールガン": "Rayfall Gun",
+  "バブルガン": "Bubble Gun",
+  "イーグルガン": "Eagle Gun",
+  "Ｖレーザーガン": "V Laser Gun",
+  "マグナムガン": "Magnum Gun",
+  "ニードルガン": "Needle Gun",
+  "スターレイヤーガン": "Star Layer Gun",
+  "グライダーガン": "Glider Gun",
+  "マルチプルガン": "Multiple Gun",
+  "トラップガン": "Trap Gun",
+  "ドリルガン": "Drill Gun",
+  "ジャイアントガン": "Giant Gun",
+  "キャッチガン": "Catch Gun",
+  "ナックルガン": "Knuckle Gun",
+  "アクセルガン": "Accel Gun",
+  "ブレードガン": "Blade Gun",
+  "スターダストガン": "Stardust Gun",
+  "ファングガン": "Fang Gun",
+  "グラビティガン": "Gravity Gun",
+  "フェニックスガン": "Phoenix Gun",
+  "ヒヨコガン": "Chick Gun",
+  "ナイトメアガン": "Nightmare Gun"
+ },
+ "bombs": {
+  "スタンダードボム": "Standard Bomb",
+  "ウェーブボム": "Wave Bomb",
+  "ストレートボム": "Straight Bomb",
+  "ライトシュートボム": "R. Shot Bomb",
+  "レフトシュートボム": "L. Shot Bomb",
+  "ライトウェーブボム": "R. Wave Bomb",
+  "レフトウェーブボム": "L. Wave Bomb",
+  "アイドリングボム": "Idling Bomb",
+  "フリーズボム": "Freeze Bomb",
+  "トマホークボム": "Tomahawk Bomb",
+  "ジェミニボム": "Gemini Bomb",
+  "サブマリンボム": "Submarine Bomb",
+  "クレセントボム": "Crescent Bomb",
+  "ディレイボム": "Delay Bomb",
+  "アクロバットボム": "Acrobat Bomb",
+  "デルタボム": "Delta Bomb",
+  "ウォールボム": "Wall Bomb",
+  "スマッシュボム": "Smash Bomb",
+  "ダブルマインボム": "Double Mine Bomb",
+  "ジオトラップボム": "Geo Trap Bomb",
+  "ジャイアントボム": "Giant Bomb",
+  "ヒヨコボム": "Chick Bomb",
+  "ジェノサイドボム": "Genocide Bomb"
+ },
+ "pods": {
+  "スタンダードポッド": "Standard Pod",
+  "シーカーポッド": "Seeker Pod",
+  "スピードポッド": "Speed Pod",
+  "コックローチポッド": "Cockroach Pod",
+  "ドルフィンポッド": "Dolphin Pod",
+  "スパイダーポッド": "Spider Pod",
+  "スカイフリーズポッド": "Sky Freeze Pod",
+  "グランドフリーズポッド": "Ground Freeze Pod",
+  "フェイントポッド": "Feint Pod",
+  "フロートポッド": "Float Pod",
+  "ジャンピングポッド": "Jumping Pod",
+  "ダイビングポッド": "Diving Pod",
+  "ウェーブポッド": "Wave Pod",
+  "サテライトポッド": "Satellite Pod",
+  "ヤジューポッド": "Beast Pod",
+  "トリプルポッド": "Triple Pod",
+  "ウォールポッド": "Wall Pod",
+  "リフレクションポッド": "Reflection Pod",
+  "リアシュートポッド": "Rear Shot Pod",
+  "サイドウェイポッド": "Sideways Pod",
+  "アンブレラポッド": "Umbrella Pod",
+  "スローイングポッド": "Throwing Pod",
+  "ダブルウェーブポッド": "Double Wave Pod",
+  "ジャイアントポッド": "Giant Pod",
+  "ヒヨコポッド": "Chick Pod",
+  "ケルベロスポッド": "Cerberus Pod"
+ },
+ "legs": {
+  "スタンダードレッグ": "Standard Leg",
+  "ハイジャンプレッグ": "High Jump Leg",
+  "グランダーレッグ": "Grounder Leg",
+  "フォーミュラーレッグ": "Formula Leg",
+  "スタビライザーレッグ": "Stabilizer Leg",
+  "ショートバーニアレッグ": "Short Burner Leg",
+  "ロングバーニアレッグ": "Long Burner Leg",
+  "クイックジャンプレッグ": "Quick Jump Leg",
+  "フェザーレッグ": "Feather Leg",
+  "ワイドジャンプレッグ": "Wide Jump Leg",
+  "ヒヨコレッグ": "Chick Leg",
+  "ファントムレッグ": "Phantom Leg"
+ },
+ "boss_part_prefix": {
+  "ゴウセツ": "Gousetsu",
+  "ミナモ": "Minamo",
+  "ホムラ": "Homura",
+  "スバル": "Subaru",
+  "シノノメ": "Shinonome",
+  "コテング": "Kotengu",
+  "ボロンジ": "Boronji",
+  "ロウガ": "Rouga",
+  "ツインズ": "Twins",
+  "ナナセ": "Nanase",
+  "ロクドウ": "Rokudou"
+ },
+ "stages": {
+  "ベーシックステージ": "Basic Stage",
+  "ベーシックステージＶ２": "Basic Stage V2",
+  "クレバスコート": "Crevasse Court",
+  "カプセルデッキＡ": "Capsule Deck A",
+  "カプセルデッキＢ": "Capsule Deck B",
+  "カプセルジェイルＡ": "Capsule Jail A",
+  "カプセルジェイルＢ": "Capsule Jail B",
+  "フローズンフィールド": "Frozen Field",
+  "マグマインフェルノ": "Magma Inferno",
+  "ゴライアスベーシック": "Goliath Basic",
+  "ゴライアスグレート": "Goliath Great",
+  "アスレチックパーク": "Athletic Park",
+  "土管広場": "Pipe Plaza",
+  "フューチャーコロシアム": "Future Coliseum",
+  "Ｌフォーメーション": "L Formation",
+  "チェックメイトエッジ": "Checkmate Edge",
+  "スパークリングアリーナ": "Sparkling Arena",
+  "タートルアイランド": "Turtle Island",
+  "ブルーオーシャン": "Blue Ocean",
+  "回転寿司": "Conveyor Sushi",
+  "バースデイケーキ": "Birthday Cake",
+  "アイスバーン": "Eisbahn",
+  "マグマホール": "Magma Hole",
+  "リトル空母": "Little Carrier",
+  "クレイジー飛行艇": "Crazy Airship",
+  "パニックキューブ": "Panic Cube",
+  "ローリングウォール": "Rolling Wall",
+  "デッドライン": "Deadline",
+  "グレイブヤード": "Graveyard",
+  "機械塔": "Machine Tower",
+  "ドレッドベーシック": "Dread Basic",
+  "シルバーランド": "Silverland",
+  "マウンテンストリーム": "Mountain Stream",
+  "マグマカタストロフィ": "Magma Catastrophe",
+  "プレアデスインパクト": "Pleiades Impact",
+  "スフィアステーション": "Sphere Station",
+  "ダークスター": "Dark Star",
+  "サドンデスステージ": "Sudden Death Stage",
+  "ギガンティックステージ": "Gigantic Stage",
+  "プレーンステージ": "Plain Stage",
+  "プラクティスステージ": "Practice Stage",
+  "王家の石室": "Royal Tomb",
+  "荒野": "Wasteland"
+ },
+ "opponents": {
+  "少年": "Boy",
+  "少女": "Girl",
+  "タクマ塾少女": "Dojo Girl",
+  "タクマ塾少年": "Dojo Boy",
+  "ロボ博士": "Dr. Robo",
+  "あやつられ少女": "Hypno Girl",
+  "あやつられ少年": "Hypno Boy",
+  "ツルギ＆ヤイバ": "Tsurugi & Yaiba",
+  "ツルギ・ヤイバ": "Tsurugi & Yaiba",
+  "じいや": "Butler",
+  "チャンピオン": "Champion",
+  "あやしい大男": "Shady Giant",
+  "あやしい少年": "Shady Boy",
+  "あやしい少女": "Shady Girl",
+  "サルエ": "Sarue",
+  "サルヅカ": "Saruzuka",
+  "イク": "Iku",
+  "ナオキ": "Naoki",
+  "マリ": "Mari",
+  "セイジ": "Seiji",
+  "ジュウゾウ": "Juuzou",
+  "サチコ": "Sachiko",
+  "ミツル": "Mitsuru",
+  "スタッフ": "Staff"
+ }
+}

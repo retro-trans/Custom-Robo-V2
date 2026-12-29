@@ -1,0 +1,264 @@
+{
+ "main_menu": [
+  {
+   "id": "btn_scenario",
+   "x": 96,
+   "y": 32,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x8FA89C"
+  },
+  {
+   "id": "btn_vs",
+   "x": 96,
+   "y": 64,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x8FAD3C"
+  },
+  {
+   "id": "btn_2on2",
+   "x": 96,
+   "y": 96,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x8FB2AC"
+  },
+  {
+   "id": "btn_free",
+   "x": 96,
+   "y": 128,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x8FB850"
+  },
+  {
+   "id": "btn_options",
+   "x": 96,
+   "y": 160,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x8FBD38"
+  }
+ ],
+ "mode_2on2": [
+  {
+   "id": "btn_how_to_play",
+   "x": 64,
+   "y": 184,
+   "width": 192,
+   "height": 32,
+   "note": "image 0x8FFA20"
+  }
+ ],
+ "match_length": [
+  {
+   "id": "btn_pt_match",
+   "x": 96,
+   "y": 64,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x9000A8, number drawn on top"
+  },
+  {
+   "id": "btn_endless",
+   "x": 96,
+   "y": 160,
+   "width": 128,
+   "height": 32,
+   "note": "image 0x900684"
+  }
+ ],
+ "scenario_select": [
+  {
+   "id": "btn_new_journey",
+   "x": 96,
+   "y": 79,
+   "width": 128,
+   "height": 48,
+   "note": "image 0x8FC258"
+  },
+  {
+   "id": "btn_grand_battle",
+   "x": 96,
+   "y": 127,
+   "width": 128,
+   "height": 48,
+   "note": "image 0x8FCC24, locked 0x8FD528"
+  }
+ ],
+ "options": [
+  {
+   "id": "option_names",
+   "x": 60,
+   "y": 50,
+   "width": 98,
+   "height": 112,
+   "note": "one line each"
+  },
+  {
+   "id": "option_values",
+   "x": 160,
+   "y": 50,
+   "width": 90,
+   "height": 80,
+   "note": "36 px per button"
+  }
+ ],
+ "name_entry": [
+  {
+   "id": "name_field",
+   "x": 92,
+   "y": 41,
+   "width": 95,
+   "height": 22,
+   "note": "6 characters"
+  },
+  {
+   "id": "char_page",
+   "x": 28,
+   "y": 72,
+   "width": 272,
+   "height": 82,
+   "note": "opens on the ABC page"
+  },
+  {
+   "id": "page_tabs",
+   "x": 44,
+   "y": 157,
+   "width": 220,
+   "height": 18,
+   "note": ""
+  }
+ ],
+ "dialogue": [
+  {
+   "id": "message",
+   "x": 56,
+   "y": 157,
+   "width": 204,
+   "height": 48,
+   "note": "3 lines of 16 px, 204 px; 200 px beside a portrait"
+  }
+ ],
+ "pause": [
+  {
+   "id": "pause_items",
+   "x": 113,
+   "y": 96,
+   "width": 90,
+   "height": 74,
+   "note": "12 px per line"
+  }
+ ],
+ "customize": [
+  {
+   "id": "part_names",
+   "x": 52,
+   "y": 57,
+   "width": 112,
+   "height": 62,
+   "note": "112 px"
+  },
+  {
+   "id": "legend",
+   "x": 30,
+   "y": 146,
+   "width": 134,
+   "height": 60,
+   "note": ""
+  }
+ ],
+ "part_info": [
+  {
+   "id": "stats",
+   "x": 37,
+   "y": 132,
+   "width": 122,
+   "height": 74,
+   "note": "labels about 50 px"
+  },
+  {
+   "id": "description",
+   "x": 159,
+   "y": 132,
+   "width": 121,
+   "height": 74,
+   "note": "6 lines, 118 px; left column of bombs and pods 4 lines, 113 px"
+  }
+ ],
+ "glossary": [
+  {
+   "id": "entry_list",
+   "x": 38,
+   "y": 32,
+   "width": 158,
+   "height": 50,
+   "note": "4 of the entries"
+  },
+  {
+   "id": "entry_text",
+   "x": 40,
+   "y": 97,
+   "width": 243,
+   "height": 110,
+   "note": "9 lines of 12 px, 243 px"
+  }
+ ],
+ "battle_advice": [
+  {
+   "id": "advice_list",
+   "x": 38,
+   "y": 32,
+   "width": 158,
+   "height": 50,
+   "note": ""
+  },
+  {
+   "id": "advice_text",
+   "x": 40,
+   "y": 97,
+   "width": 243,
+   "height": 110,
+   "note": "9 lines of 12 px, 243 px"
+  }
+ ],
+ "stage_select": [
+  {
+   "id": "stage_name",
+   "x": 44,
+   "y": 28,
+   "width": 140,
+   "height": 14,
+   "note": ""
+  },
+  {
+   "id": "stage_text",
+   "x": 38,
+   "y": 186,
+   "width": 252,
+   "height": 26,
+   "note": "2 centred lines, 252 px"
+  }
+ ],
+ "controls": [
+  {
+   "id": "pad_diagram",
+   "x": 47,
+   "y": 39,
+   "width": 224,
+   "height": 160,
+   "note": "image 0x913F1C"
+  }
+ ],
+ "map_banner": [
+  {
+   "id": "building_name",
+   "x": 118,
+   "y": 32,
+   "width": 140,
+   "height": 14,
+   "note": "title over a building"
+  }
+ ]
+}
