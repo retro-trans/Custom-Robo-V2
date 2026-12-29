@@ -128,7 +128,7 @@ and then edited by machine passes.
 The text font is [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) by TakWolf, under the
 [SIL Open Font License 1.1](tools/font/OFL.txt).
 
-Part and robo names mostly follow the lists at [Almar's Guides](https://almarsguides.com/retro/walkthroughs/n64/games/custom-robo-v2/misc/lists/).
+Part and robo names mostly follow the lists at [Almar's Guides](https://almarsguides.com/retro/walkthroughs/n64/games/custom-robo-v2/misc/lists/robos-1/).
 
 ## Status
 
