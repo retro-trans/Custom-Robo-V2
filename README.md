@@ -16,6 +16,9 @@ The parts that most need a player are listed under [Status](#status). A test on 
 
 The latest release is **[v0.8.0](https://github.com/retro-trans/Custom-Robo-V2/releases/tag/v0.8.0)**, the first public version.
 
+> [!IMPORTANT]
+> **Custom Robo V2 requires 16 Kbit EEPROM (2 KB).** With automatic save detection, M64Py 0.3.0 and Project64 3.0.1 can skip name entry and show a black screen after you select **A New Journey**. [Set up your emulator before starting a new file](#emulator-setup).
+
 Version 0.8.0 covers:
 
 - All story dialogue and choices: 4,811 lines.
@@ -44,11 +47,31 @@ By hand, use Delta Patcher, or xdelta3 on the command line:
 
 The result must have the SHA-1 `41090d786a8a80176b79a74e967d2cbccd89d038`.
 
-**Set the save type to 16 Kbit EEPROM** if your emulator or flash cart does not recognise the patched ROM. With the wrong type, the game
-freezes at the first save.
+### Emulator setup
 
-**Start the patched game from a cold boot.** Emulator save states from another version keep the old program in memory. In-game saves from
-our earlier test builds still load; saves from the Japanese game have not been tested.
+Set the save type for the patched game to **16 Kbit EEPROM**. This also applies to flash carts that need a manual save setting.
+
+We tested the following settings on Windows with **English v0.8.0**. Close the emulator and back up your saves and the configuration file first. Add the matching block at the end of the file. If the bracketed section already exists, update its settings in place.
+
+**M64Py 0.3.0 portable** — Open `mupen64plus.ini` beside `m64py.exe`. This entry uses the Japanese game's save settings.
+
+```ini
+[D86D87C3F073B7CCD8ED7FFB8F0597CD]
+GoodName=Custom Robo V2 (English v0.8.0)
+RefMD5=115118DD5E0F02D82BA1BF070A7B78F1
+```
+
+**Project64 3.0.1** — Open `Config/Project64.rdb` in the Project64 folder.
+
+```ini
+[B2713FEE-4C1C156D-C:4A]
+Good Name=Custom Robo V2 (English v0.8.0)
+Save Type=16kbit Eeprom
+```
+
+Save the file and **cold boot the patched ROM** without loading an emulator save state. Choose **Scenario**, select an empty file and choose **Start Game**. You should see the name entry screen before **A New Journey**.
+
+In both emulators we reached the opening dialogue and confirmed that the new file was still there after restarting. In-game saves from earlier English test builds still load. Saves from the Japanese game have not been tested.
 
 ## Translate it
 
@@ -136,7 +159,7 @@ Part and robo names mostly follow the lists at [Almar's Guides](https://almarsgu
 | --- | --- |
 | Translation | 4,811 of 4,811 dialogue lines, 1,204 of 1,273 menu texts (the other 69 stay on purpose), 17 pictures, credits |
 | Human proofreading | not started. The script has had three machine passes: accuracy, editing, proofreading |
-| Playtesting | partial, in one emulator (mupen64plus) only |
+| Playtesting | Partial in Mupen64Plus. New game and save checks in M64Py and Project64. |
 
 **Played in English:** the first four story battles and on into the second day, a full VS match won by each side, one 2on2 round and
 the 2on2 tutorial. Most of this was on builds 0.2.0 to 0.2.2, before the font change. Later chapters were only opened with a test ROM: first scenes of 24 of the 78.
